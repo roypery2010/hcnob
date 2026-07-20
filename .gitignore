@@ -1,0 +1,19 @@
+# Compiled binaries
+build
+build.exe
+hello
+hello.exe
+main
+main.exe
+
+# Object files and build artifacts
+*.o
+*.obj
+*.BIN
+*.bin
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
